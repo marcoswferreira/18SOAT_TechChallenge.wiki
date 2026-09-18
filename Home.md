@@ -1,10 +1,18 @@
-# Bem vindo ao 18SOAT_TechChallenge wiki!
+# 📌 FIAP Tech Challenge - Arquitetura de Software (Fase 1)
 
-Nesta wiki, você encontrará toda a documentação do projeto referente ao Domain-Driven Design (DDD) e outras práticas adotadas.
+## 🗺️ Guia de Navegação
 
-## 📚 Índice de Documentação
+| Seção | Conteúdo Principal | Link Direto |
+| :--- | :--- | :--- |
+| 🗣️ **Linguagem Ubíqua** | Dicionário de termos, atores e entidades do domínio | [Acessar Página](https://github.com/marcoswferreira/18SOAT_TechChallenge/wiki/Linguagem-Ubiqua) |
+| ⚡ **Event Storming** | Mapeamento de eventos, comandos, agregados e regras | [Acessar Página](https://github.com/marcoswferreira/18SOAT_TechChallenge/wiki/Event-Storming) |
+| 📖 **Domain Storytelling** | Diagramas e narrativas dos cenários de uso | [Acessar Página](https://github.com/marcoswferreira/18SOAT_TechChallenge/wiki/Domain-Storytelling) |
+| 🏗️ **Arquitetura e Estrutura da Solução** | Clean Architecture, stack técnica, testes e roadmap | [Acessar Página](https://github.com/marcoswferreira/18SOAT_TechChallenge/wiki/Arquitetura-e-Estrutura-da-Solu%C3%A7%C3%A3o) |
 
-- [Linguagem Ubíqua](https://github.com/marcoswferreira/18SOAT_TechChallenge/wiki/linguagem-ubiqua)
-- [Event Storming](https://github.com/marcoswferreira/18SOAT_TechChallenge/wiki/event-storming)
-- [Domain Storytelling](https://github.com/marcoswferreira/18SOAT_TechChallenge/wiki/domain-storytelling)
-- [Arquitetura](https://github.com/marcoswferreira/18SOAT_TechChallenge/wiki/architecture)
+---
+
+## 🛠️ Stack & Tecnologias
+
+* **Linguagem / Framework:** .NET 10 / C#
+* **Banco de Dados:** PostgreSQL 16
+* **Containerização:** Docker & Docker Compose
