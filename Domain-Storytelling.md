@@ -1,5 +1,3 @@
-# Domain Storytelling (As-Is)
-
 Nesta página, documentamos o fluxo de negócio **atual (As-Is)** da oficina mecânica, antes da implementação do Sistema Integrado. Atualmente, o processo é feito de forma desorganizada, utilizando anotações manuais e planilhas.
 
 ## Atores
