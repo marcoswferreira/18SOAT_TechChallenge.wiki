@@ -1,5 +1,3 @@
-# Linguagem Ubíqua
-
 A **Linguagem Ubíqua** é o vocabulário compartilhado entre os especialistas do negócio (equipe da oficina) e a equipe de desenvolvimento. Utilizaremos os termos abaixo para garantir que todas as comunicações, documentações e o próprio código do sistema usem a mesma terminologia, evitando ambiguidades.
 
 ## Atores
