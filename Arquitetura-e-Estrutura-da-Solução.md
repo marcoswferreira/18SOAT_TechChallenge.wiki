@@ -1,5 +1,3 @@
-# Arquitetura e Estrutura da Solução (SIAES)
-
 Este documento descreve as decisões arquiteturais e a organização física e lógica da solução **SIAES**.
 
 ## 1. Padrão Arquitetural
