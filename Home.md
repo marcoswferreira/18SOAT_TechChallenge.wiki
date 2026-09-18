@@ -7,3 +7,4 @@ Nesta wiki, você encontrará toda a documentação do projeto referente ao Doma
 - [Linguagem Ubíqua](https://github.com/marcoswferreira/18SOAT_TechChallenge/wiki/linguagem-ubiqua)
 - [Event Storming](https://github.com/marcoswferreira/18SOAT_TechChallenge/wiki/event-storming)
 - [Domain Storytelling](https://github.com/marcoswferreira/18SOAT_TechChallenge/wiki/domain-storytelling)
+- [Arquitetura](https://github.com/marcoswferreira/18SOAT_TechChallenge/wiki/architecture)
